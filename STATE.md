@@ -1,6 +1,6 @@
 # STATE: where the project is right now
 
-Updated 2026-11-19 · project complete; submission zip built from the last commit.
+Updated 2026-11-30 · project complete; submission zip built; presentation handoff in `PRESENTATION_HANDOFF.md`.
 One screen, overwritten (not appended) by whoever works next; history goes to the log in `docs/HANDOFF.md`.
 
 ## Now
@@ -21,6 +21,7 @@ One screen, overwritten (not appended) by whoever works next; history goes to th
 ## Index
 | Need | Read |
 |---|---|
+| **Final presentation: story, numbers, figures, demo, Q&A** | `PRESENTATION_HANDOFF.md` |
 | Build, run, options, layout | `README.md` |
 | Rules, commands, code conventions (agents) | `CLAUDE.md` |
 | Training rules and file formats | `SPEC.md` |
